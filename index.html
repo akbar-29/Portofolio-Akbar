@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Portofolio Akbar</title>
+    <link rel="stylesheet" href="stayle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:wght@300..800&family=Playfair+Display:wght@400..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="header-list">
+        <div class="div-list ">
+            <ul class="ul-list">
+                <li class="active">
+                    <i class="fa-regular fa-house"></i>
+                    <a href="#home">Home</a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-address-card"></i>
+                    <a href="#about">About</a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-folder-open"></i>
+                    <a href="#project">Projects</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-certificate"></i>
+                    <a href="#certifications">Certification</a>
+                </li>
+                <li>
+                    <i class="fa-solid fa-users"></i>
+                    <a href="#Organizations">Organizations</a>
+                </li>
+                <li>
+                    <i class="fa-regular fa-envelope"></i>
+                    <a href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <!-- Home Section -->
+<section class="home" id="home">
+    <div class="home-container">
+        <div class="home-section">
+            <div class="info-home">
+
+                <h1>Akbar Nugraha</span></h1>
+                <h3> Software Engineering </h3>
+
+                <div class="info-p">
+                  <p>Software Engineering Technology student passionate about software development</p>
+                  <p>with hands-on experience building modern, responsive websites and applications.</p>
+                </div>
+
+                <div class="info-p2">
+                    <p><i class="fa-solid fa-location-dot"></i>Bekasi, Indonesia</p>
+                    <p><i class="fa-solid fa-briefcase"></i> Ready to Work</p>
+                </div>
+
+                <div class="btnn">
+                    <button class="btn-home1" onclick="location.href='#project'">
+                      <i class="fa-solid fa-arrow-right"></i> View Projects
+                    </button>
+                    <button class="btn-home2" onclick="downloadCV()">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </button>
+
+                      <script>
+                      function downloadCV() {
+                          const link = document.createElement("a");
+                          link.href = "files/Cv-Akbar Nugraha.pdf";
+                          link.download = "Cv-Akbar Nugraha.pdf";
+                          link.click();
+                      }
+                      </script>
+
+                </div>
+
+                <div class="hhr">
+                    <hr>
+                </div>
+
+                <div class="follow">
+                    <p class="followw">Follow me:</p>
+                    <ul>
+                        <li><a href="https://github.com/akbar-29"><i class="fa-brands fa-github"></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/akbar-nugraha-48012b376"><i class="fa-brands fa-linkedin"></i></a></li>
+                        <li><a href="https://www.instagram.com/akbarngh29?igsh=MTV6MzY5MDh2cW52eg=="><i class="fa-brands fa-instagram"></i></a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <img src="images/img2.jpg" alt="Profile Image">
+    </div>
+</section>
+    <!-- About Section -->
+<section class="about" id="about">
+    
+    <p class="about-label">ABOUT ME</p>
+
+    <div class="title">
+        <h1>Building Modern</h1>
+        <h1>Web Applications</h1>
+    </div>
+
+    <div class="hrrr">
+        <hr>
+    </div>
+
+    <div class="about-container">
+
+        <div class="info-about">
+
+            <div class="about-info">
+            
+              <p>
+                  I am a Software Engineering Technology student passionate about building
+                  modern web and mobile applications. I enjoy turning ideas into functional,
+                  efficient, and user-friendly software solutions that create real value for users.
+              </p>
+
+              <p>
+                  Skilled in PHP, Laravel, CodeIgniter, MySQL, HTML, CSS, JavaScript, Bootstrap,
+                  and Android development, I have completed various academic and personal projects
+                  that strengthened my technical, analytical, and problem-solving abilities.
+                  I am highly motivated to learn, adapt, and contribute to innovative software development teams.
+              </p>
+
+            </div>
+
+            <h2>Professional Highlights</h2>
+
+           <div class="c1">
+                <h3><i class="fa-solid fa-code"></i> Technical Skills</h3>
+                <p>PHP, Laravel, CodeIgniter, JavaScript, HTML, CSS, MySQL, Python, C++</p>
+            </div>
+
+            <div class="c1">
+                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                <p>Software Engineering Technology Student at Politeknik Meta Industri</p>
+            </div>
+
+            <div class="c1">
+                <h3><i class="fa-solid fa-folder-open"></i> Projects</h3>
+                <p>Developed 5+ academic and personal projects in web and mobile development</p>
+            </div>
+
+         </div>
+
+       </div>
+    </div>
+    
+</section>
+     <section class="project" id="project">
+        <p>PROJECTS</p>
+        <h1>Featured Work</h1>
+        <hr>
+        <div class="info-pro">
+            <p>A showcase of my recent projects demonstrating expertise in full-stack </p>
+            <p>development, modern frameworks, and creative problem-solving.</p>
+        </div>
+        <div class="projects-container">
+
+    <div class="project-card">
+    <img src="images/wow1.png" alt="Web Development">
+    <h3>Web Development</h3>
+    <p>
+        Professional website development services with modern, responsive,
+        and user-friendly designs for businesses and organizations.
+    </p>
+      <div class="skills">
+        <a href="#">HTML</a>
+        <a href="#">CSS</a>
+        <a href="#">JavaScript</a>
+      </div>
+      <div class="btns">
+        <a href="https://akbar-29.github.io/compound-profile/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/wow2.jpeg" alt="IoT Monitoring System">
+      <h3>IoT Monitoring System</h3>
+      <p>
+        Smart monitoring system using IoT technology for real-time data collection,
+        device control, and remote monitoring.
+      </p>
+
+      <div class="skills">
+        <a href="#">Arduino</a>
+        <a href="#">ESP32</a>
+        <a href="#">Firebase</a>
+        <a href="#">IoT</a>
+       </div>
+      <div class="btns">
+        <a href="https://drive.google.com/file/d/1E_uOZNqZTOamHFS2H2bW5M3NljpcbpRQ/view?usp=drive_link" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/wow3.png" alt="Employee Attendance System">
+      <h3>Employee Attendance System</h3>
+      <p>
+        Web-based employee attendance system with real-time attendance records,
+        employee management, and attendance report features.
+      </p>
+      <div class="skills">
+        <a href="#">CodeIgniter</a>
+        <a href="#">Bootstrap</a>
+        <a href="#">MySQL</a>
+        <a href="#">PHP</a>
+     </div>
+      <div class="btns">  
+        <a href="https://akbar-29.github.io/absen-karyawan/" class="btn">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/wow4.png" alt="Blog Website">
+      <h3>Campus Website</h3>
+      <p>A simple website that can display information related to students.</p>
+      <div class="skills">
+        <a href="#">Laravel</a>
+        <a href="#">PHP</a>
+        <a href="#">API</a>
+        <a href="#">Bootstrap</a>
+      </div>
+      <div class="btns">
+        <a href="https://akbar-29.github.io/web-kampus/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/wow5.png" alt="Game Landing Page">
+      <h3>Travel Website</h3>
+        <p> Modern travel website with tour packages, destination information, online booking, and responsive design for an enjoyable travel experience.</p>
+      <div class="skills">
+        <a href="#">Kotlin</a>
+        <a href="#">Android</a>
+        <a href="#">API</a>
+      </div>
+      <div class="btns">
+        <a href="https://akbar-29.github.io/trivel-web/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/wow6.jpeg" alt="Task Manager">
+      <h3>Financial applications</h3>
+      <p>Personal savings app with CRUD features and clean UI.</p>
+      <div class="skills">
+        <a href="#">Kotlin</a>
+        <a href="#">Jetpack Compose</a>
+        <a href="#">Android</a>
+      </div>
+      <div class="btns">
+        <a href="https://akbar-29.github.io/apk-tabungan/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+    </section>
+     <section class="certification" id="certifications">
+        <p>CERTIFICATIONS</p>
+        <h1>Certifications that I have</h1>
+        <hr>
+       <div class="certification-container">
+
+        <div class="certification-card">
+            <img src="images/cp1.jpg" alt="OOP Certification">
+            <h3>Object-Oriented Programming (OOP)</h3>
+            <p>I have obtained a certification in Object-Oriented Programming (OOP), which deepened my understanding of fundamental concepts and their application in software development.</p>
+        </div>
+
+        <div class="certification-card">
+            <img src="images/cp2.jpg" alt="Responsive Web Design Certification">
+            <h3>Responsive Web Design</h3>
+            <p>I have earned a Responsive Web Design certification and understand how to create adaptive and responsive website layouts across various devices.</p>
+        </div>
+
+        <div class="certification-card">
+            <img src="images/cp3.jpg" alt="Java Certification">
+            <h3>Java Programming</h3>
+            <p>I have earned a Java certification, equipping me with a strong foundation in programming basics and object-oriented concepts.</p>
+        </div>
+        
+        <div class="certification-card">
+          <img src="images/cp4.jpg" alt="C Language Certification">
+          <h3>C Programming</h3>
+          <p>I have obtained a C Programming certification with an understanding of core programming concepts and procedural-based software development.</p>
+        </div>
+
+        <div class="certification-card">
+          <img src="images/cp5.jpg" alt="Pemograman Pyhton">
+          <h3>Python Programming</h3>
+          <p>Certified in Python Programming with a solid understanding of core programming concepts and problem-solving.</p>
+        </div>
+
+        <div class="certification-card">
+          <img src="images/cp6.jpg" alt="sql">
+          <h3>SQL Programming</h3>
+          <p>Certified in SQL Programming with skills in writing queries and managing relational databases.</p>
+        </div>
+        <div class="certification-card">
+          <img src="images/cp7.jpeg" alt="Public Speaking">
+          <h3>Public Speaking</h3>
+          <p>Certified in Public Speaking with skills in effective communication, audience engagement, and confident presentation delivery.</p>
+        </div>
+        <div class="certification-card">
+          <img src="images/cp8.png" alt="Public Speaking">
+          <h3>Cyber Security</h3>
+          <p>Certified in Cyber Security with skills in identifying vulnerabilities, implementing protective measures, and ensuring data integrity.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+      <!-- Organizations & Activities Section -->
+  <section class="Organizations" id="Organizations">
+    <p>ORGANIZATIONS & ACTIVITIES</p>
+    <h1>Leadership & Extracurricular Experience</h1>
+    <hr>
+    
+    <div class="organization-container">
+        
+        <!-- Experience 1: BEM -->
+        <div class="organization-card">
+            <div class="org-icon">
+                <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <div class="org-details">
+                <h3>Badan Eksekutif Mahasiswa (BEM)</h3>
+                <p class="org-role">Secretary</p>
+                <p class="org-desc">
+                    Responsible for managing structural data administration, designing official event proposals, 
+                    and coordinating institutional correspondence to ensure seamless execution of campus programs.
+                </p>
+                <div class="org-tags">
+                    <span>Data Management</span>
+                    <span>Proposal Drafting</span>
+                    <span>Administration</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience 2: Seminar & Activities -->
+        <div class="organization-card">
+            <div class="org-icon">
+                <i class="fa-solid fa-microphone-lines"></i>
+            </div>
+            <div class="org-details">
+                <h3>Seminars & Professional Workshops</h3>
+                <p class="org-role">Active Participant & Organizer</p>
+                <p class="org-desc">
+                    Actively engaged in national and campus-scale software development seminars, technology workshops, 
+                    and soft skills training to stay updated with industry trends and expand professional networking.
+                </p>
+                <div class="org-tags">
+                    <span>Public Speaking</span>
+                    <span>Networking</span>
+                    <span>Tech Seminars</span>
+                </div>
+            </div>
+        </div>
+
+      </div>
+  </section>
+     <section class="contact" id="contact">
+        <p>CONTACT</p>
+        <h1>Contact me</h1>
+        <div class="contact-content">
+      <div class="contact-info slide-in-left">
+        <p>I am always open to meaningful projects and new career opportunities. With strong dedication, adaptability, and a passion for continuous learning, I am eager to contribute my skills and grow professionally as part of a dynamic team.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>akbarnugraahaaa@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>0896-9983-9712</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Perumahan Cibarusah Indah,Kab.Bekasi,Jawa Barat</span>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/akbar-29" class="social-link" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/akbar-nugraha-48012b376" class="social-link" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://wa.me/089699839712" class="social-link" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form slide-in-right">
+        <form id="contact-form">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required name="user_name">
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required name="user_email">
+          </div>
+          <div class="form-group">
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Send Message</button>
+        </form>
+      </div>
+    </div>
+     </section>
+     <footer class="footer">
+  <div class="footer-container">
+    <h2 class="footer-logo">Akbar Nugraha</h2>
+    <ul class="footer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#project">Projects</a></li>
+      <li><a href="#certifications">Certification</a></li>
+      <li><a href="#Organizations">Organizations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="https://github.com/akbar-29" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/akbar-nugraha-48012b376" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://wa.me/089699839712" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Akbar Nugraha. Portofolio</p>
+  </div>
+</footer>
+
+     <script src="main.js"></script>
+</body>
+
+</html>
